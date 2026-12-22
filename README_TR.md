@@ -65,11 +65,11 @@ Proxy uygulamaları (Quantumult X, Surge, Loon, Egern, Stash vb.) için profil s
 | Simge Seti | Stil / Açıklama | Simge Sayısı |
 |---|---|---|
 | [Qure mini](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/Quremini.json) | Mini şeffaf tema, abonelik simgeleri için ideal | 347 |
-| [Qure Color（全部）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-All.json) | Renkli tema · Tüm simgeler | 310 |
+| [Qure Color（全部）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-All.json) | Renkli tema · Tüm simgeler | 318 |
 | [Qure Color（默认）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Default.json) | Renkli tema · Varsayılan | 15 |
 | [Qure Color（常用）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Common.json) | Renkli tema · Sık kullanılanlar | 12 |
-| [Qure Color（应用与游戏）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-AppGame.json) | Renkli tema · Uygulamalar ve oyunlar | 41 |
-| [Qure Color（服务）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Service.json) | Renkli tema · Hizmetler | 16 |
+| [Qure Color（应用与游戏）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-AppGame.json) | Renkli tema · Uygulamalar ve oyunlar | 47 |
+| [Qure Color（服务）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Service.json) | Renkli tema · Hizmetler | 18 |
 | [Qure Color（其它）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Other.json) | Renkli tema · Diğer | 47 |
 | [Qure Color（地区）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Area.json) | Renkli tema · Bölgeler | 56 |
 | [Qure Color（流媒体）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Media.json) | Renkli tema · Akış medyası | 99 |

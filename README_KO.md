@@ -65,11 +65,11 @@
 | 아이콘 세트 | 스타일 / 설명 | 아이콘 수 |
 |---|---|---|
 | [Qure mini](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/Quremini.json) | 미니 투명 테마, 구독 아이콘으로 적합 | 347 |
-| [Qure Color（全部）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-All.json) | 컬러 테마 · 모든 아이콘 | 310 |
+| [Qure Color（全部）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-All.json) | 컬러 테마 · 모든 아이콘 | 318 |
 | [Qure Color（默认）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Default.json) | 컬러 테마 · 기본 | 15 |
 | [Qure Color（常用）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Common.json) | 컬러 테마 · 자주 쓰는 아이콘 | 12 |
-| [Qure Color（应用与游戏）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-AppGame.json) | 컬러 테마 · 앱 및 게임 | 41 |
-| [Qure Color（服务）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Service.json) | 컬러 테마 · 서비스 | 16 |
+| [Qure Color（应用与游戏）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-AppGame.json) | 컬러 테마 · 앱 및 게임 | 47 |
+| [Qure Color（服务）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Service.json) | 컬러 테마 · 서비스 | 18 |
 | [Qure Color（其它）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Other.json) | 컬러 테마 · 기타 | 47 |
 | [Qure Color（地区）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Area.json) | 컬러 테마 · 지역 | 56 |
 | [Qure Color（流媒体）](https://raw.githubusercontent.com/lzr52o/ConfigIconLibrary/master/icons/QureColor-Media.json) | 컬러 테마 · 스트리밍 미디어 | 99 |
