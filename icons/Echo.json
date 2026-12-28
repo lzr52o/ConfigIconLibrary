@@ -1,1 +1,138 @@
-{"name": "Echo", "description": "Echo 抠图图标", "icons": [{"name": "pinduoduo.png", "url": "https://rex.lzr52o.ccwu.cc/files/surge-pinduoduo-cutout.png"}, {"name": "xianyu.png", "url": "https://rex.lzr52o.ccwu.cc/files/surge-xianyu-cutout.png"}, {"name": "doubao.png", "url": "https://rex.lzr52o.ccwu.cc/files/surge-doubao-cutout.png"}]}
+{
+  "name": "Echo",
+  "description": "Echo 策略组图标（外区+国内）",
+  "icons": [
+    {
+      "name": "全球加速",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Area.png"
+    },
+    {
+      "name": "苹果服务",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Apple.png"
+    },
+    {
+      "name": "港台番剧",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Bahamut.png"
+    },
+    {
+      "name": "国际媒体",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png"
+    },
+    {
+      "name": "电报代理",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Telegram.png"
+    },
+    {
+      "name": "黑白名单",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hijacking.png"
+    },
+    {
+      "name": "AI助手",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/ChatGPT.png"
+    },
+    {
+      "name": "Google",
+      "url": "https://raw.githubusercontent.com/lige47/lige_icon/master/icon/04ProxySoft/google%281%29.png"
+    },
+    {
+      "name": "Meta",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Instagram.png"
+    },
+    {
+      "name": "X",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Twitter.png"
+    },
+    {
+      "name": "Reddit",
+      "url": "https://rex.lzr52o.ccwu.cc/files/surge-reddit-hd.png"
+    },
+    {
+      "name": "GitHub",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/GitHub.png"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png"
+    },
+    {
+      "name": "LINE",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Line.png"
+    },
+    {
+      "name": "微博",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Weibo.png"
+    },
+    {
+      "name": "支付宝",
+      "url": "https://rex.lzr52o.ccwu.cc/files/surge-alipay-blue.png"
+    },
+    {
+      "name": "哔哩哔哩",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/bilibili.png"
+    },
+    {
+      "name": "抖音",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/TikTok.png"
+    },
+    {
+      "name": "小红书",
+      "url": "https://rex.lzr52o.ccwu.cc/files/surge-xiaohongshu-hd.png"
+    },
+    {
+      "name": "微信",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/WeChat.png"
+    },
+    {
+      "name": "百度网盘",
+      "url": "https://raw.githubusercontent.com/lige47/lige_icon/master/icon/03CNSoft/baidunetdisk%281%29.png"
+    },
+    {
+      "name": "豆包",
+      "url": "https://rex.lzr52o.ccwu.cc/files/surge-doubao-hd.png"
+    },
+    {
+      "name": "淘宝",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Taobao.png"
+    },
+    {
+      "name": "京东",
+      "url": "https://rex.lzr52o.ccwu.cc/files/surge-jingdong-joy.png"
+    },
+    {
+      "name": "拼多多",
+      "url": "https://rex.lzr52o.ccwu.cc/files/surge-pinduoduo-cutout.png"
+    },
+    {
+      "name": "闲鱼",
+      "url": "https://rex.lzr52o.ccwu.cc/files/surge-xianyu-yellow.png"
+    },
+    {
+      "name": "香港节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Hong_Kong.png"
+    },
+    {
+      "name": "台湾节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/China.png"
+    },
+    {
+      "name": "日本节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Japan.png"
+    },
+    {
+      "name": "狮城节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/Singapore.png"
+    },
+    {
+      "name": "美国节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/United_States.png"
+    },
+    {
+      "name": "特殊节点",
+      "url": "https://raw.githubusercontent.com/Koolson/Qure/master/IconSet/Color/World_Map.png"
+    },
+    {
+      "name": "京东红狗",
+      "url": "https://rex.lzr52o.ccwu.cc/files/surge-jingdong-dog.png"
+    }
+  ]
+}
