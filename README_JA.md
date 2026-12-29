@@ -156,6 +156,23 @@
 
 1 つのアイコンだけ使いたい場合は、セット全体を購読する必要はありません。アイコンの PNG 直リンクを `img-url=` の後に入力するだけです。アイコンの PNG アドレスは通常、原作者のリポジトリにあり、アイコン名から組み立てます。たとえば Qure のアイコンは `https://raw.githubusercontent.com/Koolson/Qure/master/Other/` ディレクトリにあります。`name.png` は実際のファイル名に置き換えてください。
 
+## 🙏 謝辞とライセンス（クレジット）
+
+本ライブラリのアイコンはすべて以下の原作者によるもので、著作権は原作者に帰属します。本ライブラリは購読用の収集にすぎず、アイコンについて一切のライセンスを付与するものではありません：
+
+| アバター | 作者 | アップストリーム | ライセンス |
+|---|---|---|---|
+| <img src="https://github.com/Koolson.png?size=64" width="32" height="32" alt="Koolson"> | [Koolson](https://github.com/Koolson) | [Koolson/Qure](https://github.com/Koolson/Qure) | オープンソースライセンスなし。転載の際は出典を明記してください |
+| <img src="https://github.com/Orz-3.png?size=64" width="32" height="32" alt="Orz-3"> | [Orz-3](https://github.com/Orz-3) | [Orz-3/mini](https://github.com/Orz-3/mini) | オープンソースライセンスなし |
+| <img src="https://github.com/Semporia.png?size=64" width="32" height="32" alt="Semporia"> | [Semporia](https://github.com/Semporia) | [Semporia/Hand-Painted-icon](https://github.com/Semporia/Hand-Painted-icon) | オープンソースライセンスなし |
+| <img src="https://github.com/tugepaopao.png?size=64" width="32" height="32" alt="tugepaopao"> | [tugepaopao](https://github.com/tugepaopao) | [tugepaopao/Image-Storage](https://github.com/tugepaopao/Image-Storage) | オープンソースライセンスなし |
+| <img src="https://github.com/Yuanxsxs.png?size=64" width="32" height="32" alt="Yuanxsxs"> | [Yuanxsxs](https://github.com/Yuanxsxs) | [Yuanxsxs/QtumultX](https://github.com/Yuanxsxs/QtumultX) | オープンソースライセンスなし |
+| <img src="https://github.com/LovedGM.png?size=64" width="32" height="32" alt="LovedGM"> | [LovedGM](https://github.com/LovedGM) | [LovedGM/Quantumult-X-TuBiao](https://github.com/LovedGM/Quantumult-X-TuBiao) | オープンソースライセンスなし |
+| <img src="https://github.com/Toperlock.png?size=64" width="32" height="32" alt="Toperlock"> | [Toperlock](https://github.com/Toperlock) | [Toperlock/Quantumult](https://github.com/Toperlock/Quantumult) | オープンソースライセンスなし |
+| <img src="https://github.com/crossutility.png?size=64" width="32" height="32" alt="crossutility"> | [crossutility](https://github.com/crossutility) | [crossutility/Quantumult-X](https://github.com/crossutility/Quantumult-X) | オープンソースライセンスなし |
+
+上記のアップストリームリポジトリはいずれもオープンソースライセンスファイルを公開していません。アイコンは個人の購読利用のみに限り、商用利用は禁止です。権利侵害がある場合は、削除のためご連絡ください。
+
 ## 免責事項
 
 1. 本ライブラリ内のアイコン・LOGO は、リソース共有および学習参考のみを目的としており、その合法性・正当性・正確性を保証しません。本ライブラリをいかなる商業目的や営利にも使用しないでください。

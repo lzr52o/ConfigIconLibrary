@@ -156,6 +156,23 @@ After adding this library's link under icon subscriptions, pick icons from the l
 
 If you only want a single icon, you don't need to subscribe to the whole set — just use the icon's direct PNG link after `img-url=`. Icon PNG URLs are usually in the original author's repository, built from the icon name; for example, Qure icons live under `https://raw.githubusercontent.com/Koolson/Qure/master/Other/`. Remember to replace `name.png` with the actual file name.
 
+## 🙏 Acknowledgements and License (Attribution)
+
+All icons in this library come from the following original authors. Copyright belongs to the original authors; this library is only a subscription collection and does not grant any license to the icons:
+
+| Avatar | Author | Upstream | License |
+|---|---|---|---|
+| <img src="https://github.com/Koolson.png?size=64" width="32" height="32" alt="Koolson"> | [Koolson](https://github.com/Koolson) | [Koolson/Qure](https://github.com/Koolson/Qure) | No open-source license; please credit the source when reposting |
+| <img src="https://github.com/Orz-3.png?size=64" width="32" height="32" alt="Orz-3"> | [Orz-3](https://github.com/Orz-3) | [Orz-3/mini](https://github.com/Orz-3/mini) | No open-source license |
+| <img src="https://github.com/Semporia.png?size=64" width="32" height="32" alt="Semporia"> | [Semporia](https://github.com/Semporia) | [Semporia/Hand-Painted-icon](https://github.com/Semporia/Hand-Painted-icon) | No open-source license |
+| <img src="https://github.com/tugepaopao.png?size=64" width="32" height="32" alt="tugepaopao"> | [tugepaopao](https://github.com/tugepaopao) | [tugepaopao/Image-Storage](https://github.com/tugepaopao/Image-Storage) | No open-source license |
+| <img src="https://github.com/Yuanxsxs.png?size=64" width="32" height="32" alt="Yuanxsxs"> | [Yuanxsxs](https://github.com/Yuanxsxs) | [Yuanxsxs/QtumultX](https://github.com/Yuanxsxs/QtumultX) | No open-source license |
+| <img src="https://github.com/LovedGM.png?size=64" width="32" height="32" alt="LovedGM"> | [LovedGM](https://github.com/LovedGM) | [LovedGM/Quantumult-X-TuBiao](https://github.com/LovedGM/Quantumult-X-TuBiao) | No open-source license |
+| <img src="https://github.com/Toperlock.png?size=64" width="32" height="32" alt="Toperlock"> | [Toperlock](https://github.com/Toperlock) | [Toperlock/Quantumult](https://github.com/Toperlock/Quantumult) | No open-source license |
+| <img src="https://github.com/crossutility.png?size=64" width="32" height="32" alt="crossutility"> | [crossutility](https://github.com/crossutility) | [crossutility/Quantumult-X](https://github.com/crossutility/Quantumult-X) | No open-source license |
+
+None of the upstream repositories above has published an open-source license file. The icons are for personal subscription use only and commercial use is prohibited; if there is any infringement, please contact us for removal.
+
 ## Disclaimer
 
 1. The icons and LOGOs in this library are shared for resource sharing and learning purposes only. Their legality, legitimacy, and accuracy are not guaranteed; do not use this library for any commercial purpose or profit;

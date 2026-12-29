@@ -156,6 +156,23 @@
 
 아이콘 하나만 쓰고 싶다면 전체 세트를 구독할 필요가 없습니다. 아이콘의 PNG 직접 링크를 `img-url=` 뒤에 입력하면 됩니다. 아이콘 PNG 주소는 보통 원작자의 저장소에 있으며 아이콘 이름으로 조합합니다. 예를 들어 Qure 아이콘은 `https://raw.githubusercontent.com/Koolson/Qure/master/Other/` 디렉터리에 있습니다. `name.png`은 실제 파일 이름으로 바꾸세요.
 
+## 🙏 감사 및 라이선스 (출처 표기)
+
+이 라이브러리의 모든 아이콘은 다음 원작자들의 작품이며, 저작권은 원작자에게 있습니다. 이 라이브러리는 구독용 수집일 뿐 아이콘에 대해 어떤 라이선스도 부여하지 않습니다:
+
+| 아바타 | 저자 | 업스트림 | 라이선스 |
+|---|---|---|---|
+| <img src="https://github.com/Koolson.png?size=64" width="32" height="32" alt="Koolson"> | [Koolson](https://github.com/Koolson) | [Koolson/Qure](https://github.com/Koolson/Qure) | 오픈소스 라이선스 없음, 전재 시 출처를 표기해 주세요 |
+| <img src="https://github.com/Orz-3.png?size=64" width="32" height="32" alt="Orz-3"> | [Orz-3](https://github.com/Orz-3) | [Orz-3/mini](https://github.com/Orz-3/mini) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/Semporia.png?size=64" width="32" height="32" alt="Semporia"> | [Semporia](https://github.com/Semporia) | [Semporia/Hand-Painted-icon](https://github.com/Semporia/Hand-Painted-icon) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/tugepaopao.png?size=64" width="32" height="32" alt="tugepaopao"> | [tugepaopao](https://github.com/tugepaopao) | [tugepaopao/Image-Storage](https://github.com/tugepaopao/Image-Storage) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/Yuanxsxs.png?size=64" width="32" height="32" alt="Yuanxsxs"> | [Yuanxsxs](https://github.com/Yuanxsxs) | [Yuanxsxs/QtumultX](https://github.com/Yuanxsxs/QtumultX) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/LovedGM.png?size=64" width="32" height="32" alt="LovedGM"> | [LovedGM](https://github.com/LovedGM) | [LovedGM/Quantumult-X-TuBiao](https://github.com/LovedGM/Quantumult-X-TuBiao) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/Toperlock.png?size=64" width="32" height="32" alt="Toperlock"> | [Toperlock](https://github.com/Toperlock) | [Toperlock/Quantumult](https://github.com/Toperlock/Quantumult) | 오픈소스 라이선스 없음 |
+| <img src="https://github.com/crossutility.png?size=64" width="32" height="32" alt="crossutility"> | [crossutility](https://github.com/crossutility) | [crossutility/Quantumult-X](https://github.com/crossutility/Quantumult-X) | 오픈소스 라이선스 없음 |
+
+위 업스트림 저장소들은 모두 오픈소스 라이선스 파일을 공개하지 않았습니다. 아이콘은 개인 구독 용도로만 사용해야 하며 상업적 사용은 금지됩니다. 권리 침해가 있는 경우 삭제를 위해 연락해 주세요.
+
 ## 면책 조항
 
 1. 이 라이브러리의 아이콘과 LOGO는 자료 공유 및 학습 참고 목적으로만 제공되며, 그 합법성, 정당성, 정확성을 보장하지 않습니다. 이 라이브러리를 어떤 상업적 목적이나 영리 목적으로도 사용하지 마세요.

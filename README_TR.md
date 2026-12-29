@@ -156,6 +156,23 @@ Bu kitaplığın bağlantısını simge aboneliklerine ekledikten sonra profil, 
 
 Yalnızca tek bir simge kullanmak istiyorsanız tüm sete abone olmanız gerekmez — simgenin doğrudan PNG bağlantısını `img-url=` sonrasına yazmanız yeterlidir. Simge PNG adresleri genellikle orijinal yazarın deposundadır ve simge adından oluşturulur; örneğin Qure simgeleri `https://raw.githubusercontent.com/Koolson/Qure/master/Other/` dizinindedir. `name.png` yerine gerçek dosya adını yazmayı unutmayın.
 
+## 🙏 Teşekkürler ve Lisans (Atıf)
+
+Bu kitaplıktaki tüm simgeler aşağıdaki orijinal yazarlara aittir ve telif hakları orijinal yazarlara aittir; bu kitaplık yalnızca abonelik amaçlı bir derlemedir ve simgeler için herhangi bir lisans vermez:
+
+| Avatar | Yazar | Kaynak (Upstream) | Lisans |
+|---|---|---|---|
+| <img src="https://github.com/Koolson.png?size=64" width="32" height="32" alt="Koolson"> | [Koolson](https://github.com/Koolson) | [Koolson/Qure](https://github.com/Koolson/Qure) | Açık kaynak lisansı yok; yeniden paylaşırken kaynağı belirtin |
+| <img src="https://github.com/Orz-3.png?size=64" width="32" height="32" alt="Orz-3"> | [Orz-3](https://github.com/Orz-3) | [Orz-3/mini](https://github.com/Orz-3/mini) | Açık kaynak lisansı yok |
+| <img src="https://github.com/Semporia.png?size=64" width="32" height="32" alt="Semporia"> | [Semporia](https://github.com/Semporia) | [Semporia/Hand-Painted-icon](https://github.com/Semporia/Hand-Painted-icon) | Açık kaynak lisansı yok |
+| <img src="https://github.com/tugepaopao.png?size=64" width="32" height="32" alt="tugepaopao"> | [tugepaopao](https://github.com/tugepaopao) | [tugepaopao/Image-Storage](https://github.com/tugepaopao/Image-Storage) | Açık kaynak lisansı yok |
+| <img src="https://github.com/Yuanxsxs.png?size=64" width="32" height="32" alt="Yuanxsxs"> | [Yuanxsxs](https://github.com/Yuanxsxs) | [Yuanxsxs/QtumultX](https://github.com/Yuanxsxs/QtumultX) | Açık kaynak lisansı yok |
+| <img src="https://github.com/LovedGM.png?size=64" width="32" height="32" alt="LovedGM"> | [LovedGM](https://github.com/LovedGM) | [LovedGM/Quantumult-X-TuBiao](https://github.com/LovedGM/Quantumult-X-TuBiao) | Açık kaynak lisansı yok |
+| <img src="https://github.com/Toperlock.png?size=64" width="32" height="32" alt="Toperlock"> | [Toperlock](https://github.com/Toperlock) | [Toperlock/Quantumult](https://github.com/Toperlock/Quantumult) | Açık kaynak lisansı yok |
+| <img src="https://github.com/crossutility.png?size=64" width="32" height="32" alt="crossutility"> | [crossutility](https://github.com/crossutility) | [crossutility/Quantumult-X](https://github.com/crossutility/Quantumult-X) | Açık kaynak lisansı yok |
+
+Yukarıdaki kaynak depoların hiçbiri açık kaynak lisans dosyası yayımlamamıştır. Simgeler yalnızca kişisel abonelik kullanımı içindir ve ticari kullanım yasaktır; herhangi bir hak ihlali varsa kaldırılması için lütfen iletişime geçin.
+
 ## Sorumluluk Reddi
 
 1. Bu kitaplıktaki simgeler ve LOGO'lar yalnızca kaynak paylaşımı ve öğrenme amaçlıdır. Bunların yasallığı, meşruiyeti ve doğruluğu garanti edilmez; bu kitaplığı hiçbir ticari amaçla veya kâr elde etmek için kullanmayın;
