@@ -156,6 +156,24 @@
 
 如果只想用某一个图标，不用订阅整套，可以直接用图标的 PNG 直链，填到 `img-url=` 后面。图标 PNG 地址一般在原作者仓库里，按图标名拼出来，例如 Qure 的图标在 `https://raw.githubusercontent.com/Koolson/Qure/master/Other/` 目录下。注意把 `name.png` 换成实际文件名。
 
+
+## 🙏 致谢与协议（署名）
+
+本库图标全部来自以下原作者，版权归原作者所有，本库仅作订阅收集，不对图标作任何授权：
+
+| 头像 | 作者 | 上游 | 协议 |
+|---|---|---|---|
+| <img src="https://github.com/Koolson.png?size=64" width="32" height="32" alt="Koolson"> | [Koolson](https://github.com/Koolson) | [Koolson/Qure](https://github.com/Koolson/Qure) | 无开源协议，转载请注明出处 |
+| <img src="https://github.com/Orz-3.png?size=64" width="32" height="32" alt="Orz-3"> | [Orz-3](https://github.com/Orz-3) | [Orz-3/mini](https://github.com/Orz-3/mini) | 无开源协议 |
+| <img src="https://github.com/Semporia.png?size=64" width="32" height="32" alt="Semporia"> | [Semporia](https://github.com/Semporia) | [Semporia/Hand-Painted-icon](https://github.com/Semporia/Hand-Painted-icon) | 无开源协议 |
+| <img src="https://github.com/tugepaopao.png?size=64" width="32" height="32" alt="tugepaopao"> | [tugepaopao](https://github.com/tugepaopao) | [tugepaopao/Image-Storage](https://github.com/tugepaopao/Image-Storage) | 无开源协议 |
+| <img src="https://github.com/Yuanxsxs.png?size=64" width="32" height="32" alt="Yuanxsxs"> | [Yuanxsxs](https://github.com/Yuanxsxs) | [Yuanxsxs/QtumultX](https://github.com/Yuanxsxs/QtumultX) | 无开源协议 |
+| <img src="https://github.com/LovedGM.png?size=64" width="32" height="32" alt="LovedGM"> | [LovedGM](https://github.com/LovedGM) | [LovedGM/Quantumult-X-TuBiao](https://github.com/LovedGM/Quantumult-X-TuBiao) | 无开源协议 |
+| <img src="https://github.com/Toperlock.png?size=64" width="32" height="32" alt="Toperlock"> | [Toperlock](https://github.com/Toperlock) | [Toperlock/Quantumult](https://github.com/Toperlock/Quantumult) | 无开源协议 |
+| <img src="https://github.com/crossutility.png?size=64" width="32" height="32" alt="crossutility"> | [crossutility](https://github.com/crossutility) | [crossutility/Quantumult-X](https://github.com/crossutility/Quantumult-X) | 无开源协议 |
+
+以上上游仓库均未发布开源协议文件，图标仅供个人订阅使用，禁止商用；如有侵权请联系删除。
+
 ## 免责声明
 
 1. 本库内所涉及图标、LOGO 仅为资源共享、学习参考之目的，不保证其合法性、正当性、准确性；切勿使用本库做任何商业用途或牟利；
